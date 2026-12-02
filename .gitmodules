@@ -1,5 +1,46 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/adamrsophie/adamrsophie.r-universe.dev
 	branch = HEAD
+[submodule "bayescompR"]
+	path = bayescompR
+	url = https://github.com/adamrsophie/bayescompR
+[submodule "controlcompR"]
+	path = controlcompR
+	url = https://github.com/adamrsophie/controlcompR
+[submodule "graphlearnR"]
+	path = graphlearnR
+	url = https://github.com/adamrsophie/graphlearnR
+[submodule "jaxR"]
+	path = jaxR
+	url = https://github.com/adamrsophie/jaxR
+[submodule "manimR"]
+	path = manimR
+	url = https://github.com/adamrsophie/manimR
+[submodule "modelcompR"]
+	path = modelcompR
+	url = https://github.com/adamrsophie/modelcompR
+[submodule "optcompR"]
+	path = optcompR
+	url = https://github.com/adamrsophie/optcompR
+[submodule "pdecompR"]
+	path = pdecompR
+	url = https://github.com/adamrsophie/pdecompR
+[submodule "pgmcompR"]
+	path = pgmcompR
+	url = https://github.com/adamrsophie/pgmcompR
+[submodule "robotcompR"]
+	path = robotcompR
+	url = https://github.com/adamrsophie/robotcompR
+[submodule "sciparseR"]
+	path = sciparseR
+	url = https://github.com/adamrsophie/sciparseR
+[submodule "simcompR"]
+	path = simcompR
+	url = https://github.com/adamrsophie/simcompR
+[submodule "symcompR"]
+	path = symcompR
+	url = https://github.com/adamrsophie/symcompR
+[submodule "z3r"]
+	path = z3r
+	url = https://github.com/adamrsophie/z3r
