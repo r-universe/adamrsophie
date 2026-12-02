@@ -1,0 +1,10 @@
+{
+  "id": 188222850,
+  "created_at": "2026-12-02T11:34:08.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["manimR", "controlcompR", "simcompR", "trialcompR", "robotcompR", "bayescompR", "sciparseR", "adempR", "regcompR"]
+}
